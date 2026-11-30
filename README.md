@@ -12,9 +12,17 @@ PulseSuite is a Windows desktop automation research project using AutoHotkey v2.
 
 The full original archive has not been published. The hub, broader localization and theming, recurring automation, macro recorder, gaming module, installer and integrity utilities are not part of this preview. It is a deliberately limited source adaptation, not the complete original suite or a production release.
 
+## Documentation
+
+[Documentation index](docs/README.md) | [User guide](docs/USER_GUIDE.md) | [Developer guide](docs/DEVELOPMENT.md) | [Architecture](docs/ARCHITECTURE.md)
+
+[Validation](docs/VALIDATION.md) | [Troubleshooting](docs/TROUBLESHOOTING.md) | [Roadmap](docs/ROADMAP.md) | [Release process](docs/RELEASE.md)
+
+[Security](SECURITY.md) | [Privacy](PRIVACY.md) | [Contributing](CONTRIBUTING.md) | [Changelog](CHANGELOG.md)
+
 ## Application screenshots
 
-Captured from the running Windows application in the [Windows screenshot workflow](https://github.com/test3457890/PulseSuite/actions/runs/46339742643). These are actual window captures of the public PulseClick preview, not mockups.
+See the [screenshot gallery and provenance](docs/screenshots/README.md) for individual image links and capture limitations. Captured from the running Windows application in the [Windows screenshot workflow](https://github.com/test3457890/PulseSuite/actions/runs/46339742643). These are actual window captures of the public PulseClick preview, not mockups.
 
 ### Main interface
 
@@ -55,7 +63,7 @@ Captured from the running Windows application in the [Windows screenshot workflo
 
 ## Validation status
 
-The source is a preview. Automated Windows checks are configured; consult the Actions tab for actual results. Live Windows screenshots of the idle, target-ready, armed, canceled and successful dry-run states are available above. Full manual acceptance, real-key dispatch verification and compiled releases are pending. See [validation instructions](docs/VALIDATION.md).
+The source is a preview. [Windows syntax and scheduling validation](https://github.com/test3457890/PulseSuite/actions/runs/46339851061) passed, including 11 scheduler assertions. Consult the Actions tab for subsequent checks. Live Windows screenshots of the idle, target-ready, armed, canceled and successful dry-run states are available above. Full manual acceptance, real-key dispatch verification and compiled releases are pending. See [validation instructions](docs/VALIDATION.md).
 
 ## Licensing
 
