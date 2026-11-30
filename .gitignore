@@ -1,0 +1,10 @@
+*.ini
+*.log
+*.exe
+*.zip
+*.7z
+logs/
+Backups/
+Support_Drafts/
+Releases/
+System/
