@@ -12,6 +12,28 @@ PulseSuite is a Windows desktop automation research project using AutoHotkey v2.
 
 The full original archive has not been published. The hub, broader localization and theming, recurring automation, macro recorder, gaming module, installer and integrity utilities are not part of this preview. It is a deliberately limited source adaptation, not the complete original suite or a production release.
 
+## Application screenshots
+
+Captured from the running Windows application in the [Windows screenshot workflow](https://github.com/test3457890/PulseSuite/actions/runs/46339742643). These are actual window captures of the public PulseClick preview, not mockups.
+
+### Main interface
+
+![PulseClick main interface](docs/screenshots/01-main-interface.png)
+
+### Local test window and target selection
+
+![Local test window](docs/screenshots/02-local-test-window.png)
+
+![Target ready](docs/screenshots/03-target-ready.png)
+
+### Scheduled action, cancellation and dry-run completion
+
+![Armed schedule](docs/screenshots/04-armed-schedule.png)
+
+![Canceled schedule](docs/screenshots/05-canceled.png)
+
+![Completed dry run](docs/screenshots/06-dry-run-completed.png)
+
 ## Run from source
 
 1. On Windows, install AutoHotkey v2 from https://www.autohotkey.com/ using the official distribution.
@@ -33,7 +55,7 @@ The full original archive has not been published. The hub, broader localization 
 
 ## Validation status
 
-The source is a preview. Automated Windows checks are configured; consult the Actions tab for actual results. Interactive Windows acceptance, authentic screenshots and compiled releases are pending. See [validation instructions](docs/VALIDATION.md).
+The source is a preview. Automated Windows checks are configured; consult the Actions tab for actual results. Live Windows screenshots of the idle, target-ready, armed, canceled and successful dry-run states are available above. Full manual acceptance, real-key dispatch verification and compiled releases are pending. See [validation instructions](docs/VALIDATION.md).
 
 ## Licensing
 

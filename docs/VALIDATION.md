@@ -15,4 +15,6 @@ Run `tests/Schedule.Tests.ahk` using AutoHotkey v2. The tests cover same-day sch
 7. Test a future local time and both same-day and next-day rollover. Check sleep/resume behavior; this preview rejects runs more than five seconds late but does not claim DST-safe scheduling.
 8. Capture actual Windows screenshots of idle, armed, canceled and completed states after these tests pass.
 
-No Windows runtime or screenshot evidence has yet been collected in this development session. No compiled installer is provided.
+The [live Windows capture run](https://github.com/test3457890/PulseSuite/actions/runs/46339742643) produced six PNG files in `docs/screenshots/`: the main interface, local target window, target ready, armed, canceled and successful dry-run states. The capture script checks actual window/status text and rejects low-color captures. This is partial interactive evidence from the hosted Windows runner, not complete manual acceptance or verification of real-key dispatch. No compiled installer is provided.
+
+To reproduce locally with Windows PowerShell, run `powershell -File scripts/Capture-Screenshots.ps1 -AutoHotkey 'C:\path\to\AutoHotkey64.exe'` from the repository root. Use only the bundled local test window.
