@@ -1,53 +1,40 @@
-# PulseSuite | Windows Desktop Automation
+# PulseSuite
 
-PulseSuite is a personal Windows desktop automation project originally developed as an AutoHotkey v2 utility for scheduling keyboard input and reducing repetitive manual interactions. PulseClick is its keyboard automation component.
+PulseSuite is a Windows desktop automation research project using AutoHotkey v2. This repository contains the public PulseClick source preview, adapted from the recovered original PulseSuite project.
 
-## Repository status
+## Public preview
 
-This repository is currently a documentation-only project overview. The original source archive has been recovered, but application code, installers, binaries and screenshots have not yet been published. The original implementation has not been runtime-tested as part of this review. Do not treat this repository as an installable release.
+- Native Windows desktop interface based on the original PulseClick one-shot screen.
+- Scheduled Enter or NumpadEnter input to a bundled local test window only.
+- Five-second test mode, one-shot execution, dry-run default and confirmation.
+- Cancel and quit controls, focus and process checks, and stale-schedule expiry.
+- No external application targets, background approval loops, gaming modules, embedded credentials or persistent input logs.
 
-## Existing prototype capabilities
+The full original archive has not been published. The hub, broader localization and theming, recurring automation, macro recorder, gaming module, installer and integrity utilities are not part of this preview. It is a deliberately limited source adaptation, not the complete original suite or a production release.
 
-Source inspection of the recovered prototype identified:
+## Run from source
 
-- One-shot scheduled keyboard input for a selected application window.
-- Configurable action limits, cooldowns and saved presets.
-- Dry-run mode and emergency cancellation controls.
-- A Windows desktop interface, status HUD and multilingual UI resources.
-- Local INI configuration and activity logging.
-- PowerShell-based integrity-checking and project maintenance utilities.
+1. On Windows, install AutoHotkey v2 from https://www.autohotkey.com/ using the official distribution.
+2. Download this repository or clone it.
+3. Open `src/PulseClick.ahk` with AutoHotkey v2 as a standard user. No administrator access is needed.
+4. Click Open test target, set the local time or use Test in 5 seconds, confirm, and focus the bundled test text box. Dry run is on by default.
+5. Cancel with Ctrl+Alt+C or quit with Ctrl+Alt+Q.
 
-These are capabilities observed in the archived source, not verified security guarantees.
+## Source layout
 
-## Intended public scope
-
-The proposed public edition will focus on user-controlled desktop automation, authorized UI testing and repetitive local workflows. It is not intended for bypassing usage limits, account restrictions, security prompts, authentication, CAPTCHAs, game rules or anti-cheat mechanisms. It must not automatically approve privileged operations or AI-generated commands.
-
-## Technical overview
-
-| Component | Technology |
+| Path | Purpose |
 | --- | --- |
-| Desktop interface and input automation | AutoHotkey v2 |
-| Configuration | Local INI files |
-| Maintenance and integrity utilities | PowerShell |
-| Original platform | Microsoft Windows |
+| src/PulseClick.ahk | Desktop interface and bounded local input |
+| src/Schedule.ahk | One-shot scheduling logic adapted from the original |
+| tests/Schedule.Tests.ahk | Scheduling regression tests |
+| .github/workflows/windows-validation.yml | Windows syntax and unit-test workflow |
+| docs/VALIDATION.md | Manual acceptance and screenshot checklist |
+| SECURITY.md | Public preview scope and limitations |
 
-## Publication and validation checklist
+## Validation status
 
-- [x] Recover original project archive.
-- [x] Inspect project structure and identify portfolio-relevant functionality.
-- [ ] Prepare a sanitized public source edition; exclude evasion-oriented gaming features, personal configuration, logs, support drafts and backups.
-- [ ] Review target validation, foreground window changes, emergency stops, action bounds and consent requirements.
-- [ ] Remove embedded default credentials and review launcher, installation and privilege behavior.
-- [ ] Reconcile inconsistent legacy security and build documentation.
-- [ ] Test on Windows with an owned, harmless local test application; verify dry run, cancellation, target changes and failure behavior.
-- [ ] Confirm dependency provenance, redistribution rights and an appropriate license.
-- [ ] Publish authentic screenshots, source and installation instructions after validation.
+The source is a preview. Automated Windows checks are configured; consult the Actions tab for actual results. Interactive Windows acceptance, authentic screenshots and compiled releases are pending. See [validation instructions](docs/VALIDATION.md).
 
-## Security and privacy
+## Licensing
 
-See [Security and publication notes](SECURITY.md) for the current review status. No claim of sandbox isolation, signed distribution, independent security certification or validated accessibility compliance is made.
-
-## License
-
-No public software license has been selected. The recovered source is not distributed through this repository at present.
+No public software license has yet been selected. Public source visibility does not by itself grant redistribution rights.
